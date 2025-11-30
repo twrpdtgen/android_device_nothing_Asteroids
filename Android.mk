@@ -1,12 +1,6 @@
-#
-# Copyright (C) 2025 The Android Open Source Project
-# Copyright (C) 2025 SebaUbuntu's TWRP device tree generator
-#
-# SPDX-License-Identifier: Apache-2.0
-#
+# Android makefile for Nothing Phone (3a) - Asteroids
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),Asteroids)
-include $(call all-subdir-makefiles,$(LOCAL_PATH))
-endif
+# Nothing fancy needed here for OrangeFox; the device config
+# lives in device.mk and BoardConfig.mk.
